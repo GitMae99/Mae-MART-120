@@ -1,1 +1,6 @@
-# MART-120
+# RocketLandFinal
+Can be found at https://maemorales.com/games/RocketLandFinal. It's a javascript browser game using the p5.js library. I originally created it for my Astronomy Lab final and have enhanced it's interface and gameplay capabilities for this course's final. 
+The goal is to pilot your rocket safely onto the landing pad by managing thrust, gravity and approach speed before you run out of fuel or crash.
+The code utilizes several core programming concepts we've covered in class and a few we haven't. I organized the game logic into modular functions to handle the main animation loop, rocket physics, thrust controls, UI gauges, and collision detection. I used arrays to manage the background stars, exhaust particles, and visual effects. Variables and conditional statements track velocity, fuel levels, and landing pad movement to determine whether a touchdown is a smooth landing or a crash.
+
+If you'd like to compare this with my earlier version, go to https://maemorales.com/games/RocketLand. 
